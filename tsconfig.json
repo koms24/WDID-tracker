@@ -1,5 +1,5 @@
 {
-  "extends": "expo/tsconfig.base",
+  "extends": "expo/tsconfig.base", //if this throws an error just restart vscode
   "compilerOptions": {
     "strict": true,
     "paths": {
